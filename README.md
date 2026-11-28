@@ -1,4 +1,8 @@
 # Bindings for SDL3 in Mojo
+
+[![Used by](https://mojourney.dev/badge/MojoGameDevs/sdl-mojo/used-by.svg)](https://mojourney.dev/repos/MojoGameDevs/sdl-mojo#used-by)
+[![Mojo version](https://mojourney.dev/badge/MojoGameDevs/sdl-mojo/mojo.svg)](https://mojourney.dev/repos/MojoGameDevs/sdl-mojo)
+
 This library generates and provides bindings for SDL3 in mojo.
 
 # Using SDL3 in Mojo
